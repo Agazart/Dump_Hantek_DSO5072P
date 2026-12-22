@@ -50,4 +50,8 @@ Dump Files for Hantek DSO5072P
  
 
 The logo is a raw 800x480 RGB565 image at the start of its partition.
- 
+
+
+## Sources
+
+- J901 JTAG pinout reference: [EEVblog — Hantek/Tekway DSO hack thread (msg4843232)](https://www.eevblog.com/forum/testgear/hantek-tekway-dso-hack-get-200mhz-bw-for-free/msg4843232/?topicseen#msg4843232)
